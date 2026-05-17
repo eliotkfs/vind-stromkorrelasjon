@@ -1,0 +1,69 @@
+Fremgangsmåte
+
+Må hente data fra metrologisk instututt, da må vi ha tempratur data og vindstyrke data, problemstilling kan vi hente fra alle vær stasjoner?, og hvor lang tid tilbake kan vi gå?
+Hvor lagrer vi dataen og henter den?, skal vi bruke en ai modell som blir kallt på til å hente det? Oppgaven handlar om hvor vi finner dataen, hvem som eier dataen og etikken og hvordan den blir brukt. Og er det riktig data for å hjelpe å svare på problemstilligen
+Må hente data fra frost da er vi på jakt etter spotpris i hver region i norge, hvor lang tid tilbake kan gå, hva slags format er det? 
+
+Greia er at vi skal prøve å se etter om det er direkte på virking på spotpris avhenging av tempratur og vindstyrke, for å se om det er korrelasjon må jeg lage en tabell med data, snittSpotpris 01/01/2025, snitttempratur 20 grader, snittvindstyrke 10/ms. da jeg må jeg teknisk sett hente data fra alle værstasjonene for å kunne lage denne gjenomsnitten for en region. '
+
+Så må jeg finne ut av andre årsaker til denne spotprisen, plassering av strøminfrastruktur, gasspriser i verden, produskjon og forbruk i hver region, politiske årsaker, jurdiske årsaker, 
+
+gå til studiekravene og se hva som skal bli sett på 
+
+
+Emnets innhold
+Temaer
+Datainnsamling
+
+Teknikker for datainnsamling
+Datarensing og forbehandling
+
+Lab
+
+Praktiske oppgaver
+Læringsutbytte
+Kunnskap
+Studenten:
+
+Har kunnskap om behovet for data i maskinlæringsprosjekter: Uten data, klarer vi ikke å utføre analyse og kunne forstå årsaker
+Kjenner til ulike typer data og deres betydning i maskinlæring: Vi har text data og bilde data, lyddata, videodata. I sammenheng med oppgaven blir det nokk NoSql eller sql lite vi bruker, som kan håndatere alt, men det vi trenger er for det meste text data, for å finne ut av snittSpotpris, snitttempratur, snittvindstyrke. Når det kommer til å se andre sammenhenger knyttet til spottprisen, kan bilder av strømforsyning være gunstig å se på, for å forstå mer av det hele bildet. 
+Og betydningen dataen menes med hvordan en maskinlæringsmodeller blir trent. Trenes den opp på textdata, bilder etc. 
+Har innsikt i metoder og kilder for innsamling av relevant data: Her er det snakk om å finne dataen som trengs for å kunne svare på problemstillingen din. Og det gjør vi gå til trustet kilder som frost, og metrologisk insututt, med må være kritisk til en vær tid, for å kunne gi et reflektert svar
+Har innsikt i teknikker for datarensing og forbehandling for maskinlæring.: Noe vi skal gå mer på senere
+Har kunnskap om etiske og juridiske aspekter ved datainnsamling og prosessering: Følger vi loven når vi henter daten, vi må tenke på personvern, er det noe sensetivt data å forholde oss til? Så lenge vi ikke publiserer oppgaven, så skal det gå fint, men i scenario hvor vi gjør dette virkelig, må vi tenke mer på frost, hvordan er firmaet deres bygd, er dataen de har hentet og viser beskyttet? og kan vi slå feil ved å vise til deres data, skulle de eksempelvis gått konkurs, havnet i retten, bli kjøpt opp. 
+Ferdigheter
+Studenten
+
+
+Kan identifisere hvilket data som trengs for spesifikke maskinlæringsprosjekter
+Kan gjøre rede for sine faglige valg for å samle inn relevant data fra ulike kilder til bruk i maskinlæring.
+Kan gjøre rede for sine faglige valg for å rense, forbehandle og klargjøre data for maskinlæringsmodeller.
+Kan reflektere over kvaliteten og relevansen av innsamlet data.
+Kan anvende verktøy for datavisualisering for å presentere og tolke data.
+Generell kompetanse
+Studenten
+
+Har forståelse for viktigheten av korrekt data i maskinlæring og kan planlegge datainnsamling deretter.
+Kan vurdere etiske og juridiske hensyn ved håndtering av data i maskinlæringsprosjekter.
+Kan samarbeide med andre for å sikre at data oppfyller kravene til maskinlæringsmodeller.
+Arbeidsinnsats
+Arbeidskrav
+Gjennomføre obligatoriske innleveringsoppgaver
+Studentene får grundig tilbakemelding på arbeidskrav og vurderes bestått/ikke bestått
+Arbeidskravene må være bestått for å gjennomføre kurset/få avsluttende vurdering
+Vurdering
+Det gjennomføres obligatoriske arbeidskrav i emnet. Disse vurderes til godkjent/ikke godkjent. Antall arbeidskrav fremkommer i emnets fremdriftsplan.
+
+Det foretas en helhetlig vurdering i emnet. Emnekarakter fastsettes basert på ett eller flere vurderingstellende elementer. Det fremkommer i emnets fremdriftsplan hva som er vurderingstellende arbeid.
+
+Arbeids- og læringsaktiviteter
+Nettbaserte forelesninger, individuelle oppgaver, gruppearbeid, presentasjoner, refleksjoner og diskusjoner
+
+Litteraturliste
+Litteraturliste oppdateres og kunngjøres ved studiestart på fagskolens nettsider innen 10. august. 
+
+Produksjon og forbruk per region — vannkraftreservoarnivå er den viktigste enkeltfaktoren i Norge
+Import/eksport — kabler til Europa (NordLink, NordNed) gjør at europeiske gasspriser påvirker norske priser direkte
+Sesong og helligdager — ikke relatert til vær i seg selv
+Politiske beslutninger — eksporten til Europa har vært politisk debattert
+Juridisk — regulering av kraftmarkedet gjennom Energiloven
